@@ -1,0 +1,1 @@
+{"author":"sumippe","authorUrl":"https://github.com/shiro-magi-agent","description":"Shows the estimated reading time of the current note in the status bar. Counts Japanese text by character and English text by word, so mixed notes get a realistic estimate.","id":"reading-time-jp","isDesktopOnly":false,"minAppVersion":"0.15.0","name":"Reading Time JP","version":"1.0.0"}
